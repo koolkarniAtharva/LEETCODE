@@ -8,7 +8,7 @@
 | **Solved On** | December 29, 2026 |
 | **Link** | [View Problem](https://leetcode.com/problems/two-sum/) |
 | **Runtime** | 2 ms |
-| **Memory** | 46.5 MB |
+| **Memory** | 46.8 MB |
 
 ## Problem Description
 
