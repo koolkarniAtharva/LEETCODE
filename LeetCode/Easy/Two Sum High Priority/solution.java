@@ -6,9 +6,7 @@ class Solution {
             if(hm.containsKey(complement)){
                 return new int [] {i,hm.get(complement)};
             }
-            else{
-                hm.put(nums[i],i);
-            }
+            hm.put(nums[i],i);
         }
         return new int [] {};
     }
