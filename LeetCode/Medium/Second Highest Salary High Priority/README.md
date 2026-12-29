@@ -7,7 +7,7 @@
 | **Language** | mysql |
 | **Solved On** | December 29, 2026 |
 | **Link** | [View Problem](https://leetcode.com/problems/second-highest-salary/) |
-| **Runtime** | 246 ms |
+| **Runtime** | 250 ms |
 | **Memory** | 0B |
 
 ## Problem Description
